@@ -1,0 +1,718 @@
+[
+  {
+    "title": "Data Scientist",
+    "description": "Builds statistical and machine learning models to extract insights and predictions from data.",
+    "skills": [
+      "python",
+      "sql",
+      "statistics",
+      "machine learning",
+      "pandas",
+      "numpy",
+      "scikit-learn",
+      "data visualization",
+      "deep learning",
+      "feature engineering"
+    ],
+    "salary_lpa": {
+      "entry": 6,
+      "mid": 15,
+      "senior": 30
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Python, NumPy, pandas",
+          "Statistics and probability",
+          "SQL joins, window functions"
+        ]
+      },
+      {
+        "stage": "Core ML (3-6 months)",
+        "items": [
+          "Supervised and unsupervised learning with scikit-learn",
+          "Feature engineering and model evaluation",
+          "2 end-to-end Kaggle-style projects"
+        ]
+      },
+      {
+        "stage": "Advanced (6-12 months)",
+        "items": [
+          "Deep learning basics (PyTorch/TensorFlow)",
+          "NLP or time series specialization",
+          "Deploy a model with Streamlit/FastAPI",
+          "Publish projects on GitHub"
+        ]
+      }
+    ],
+    "certifications": [
+      "Google Professional ML Engineer",
+      "IBM Data Science Professional Certificate",
+      "Microsoft DP-100"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "description": "Turns raw data into dashboards and business insights using SQL, spreadsheets and BI tools.",
+    "skills": [
+      "sql",
+      "excel",
+      "power bi",
+      "tableau",
+      "python",
+      "pandas",
+      "data visualization",
+      "statistics",
+      "data cleaning",
+      "reporting"
+    ],
+    "salary_lpa": {
+      "entry": 3.5,
+      "mid": 8,
+      "senior": 16
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "Advanced Excel (pivot, lookup)",
+          "SQL querying",
+          "Basic statistics"
+        ]
+      },
+      {
+        "stage": "Tools (2-5 months)",
+        "items": [
+          "Power BI or Tableau dashboards",
+          "Python with pandas and matplotlib",
+          "Data cleaning projects"
+        ]
+      },
+      {
+        "stage": "Job ready (5-8 months)",
+        "items": [
+          "3 portfolio dashboards",
+          "Business case studies",
+          "Storytelling with data"
+        ]
+      }
+    ],
+    "certifications": [
+      "Microsoft PL-300",
+      "Google Data Analytics Certificate",
+      "Tableau Desktop Specialist"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "description": "Productionizes ML models, building pipelines, APIs and monitoring at scale.",
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "pytorch",
+      "tensorflow",
+      "docker",
+      "mlops",
+      "sql",
+      "git",
+      "cloud",
+      "fastapi",
+      "nlp"
+    ],
+    "salary_lpa": {
+      "entry": 8,
+      "mid": 20,
+      "senior": 40
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Python, data structures",
+          "ML fundamentals",
+          "Git and Linux"
+        ]
+      },
+      {
+        "stage": "Engineering (3-7 months)",
+        "items": [
+          "PyTorch or TensorFlow",
+          "Docker, FastAPI model serving",
+          "Experiment tracking (MLflow)"
+        ]
+      },
+      {
+        "stage": "Production (7-12 months)",
+        "items": [
+          "CI/CD for ML",
+          "Cloud deployment (AWS/GCP/Azure)",
+          "Monitoring and drift detection"
+        ]
+      }
+    ],
+    "certifications": [
+      "AWS Machine Learning Specialty",
+      "TensorFlow Developer Certificate",
+      "Azure AI Engineer"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "description": "Designs and builds both the user interface and server-side logic of web applications.",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "node.js",
+      "sql",
+      "mongodb",
+      "git",
+      "rest api",
+      "typescript",
+      "docker"
+    ],
+    "salary_lpa": {
+      "entry": 4,
+      "mid": 12,
+      "senior": 25
+    },
+    "roadmap": [
+      {
+        "stage": "Frontend (0-3 months)",
+        "items": [
+          "HTML, CSS, responsive design",
+          "JavaScript ES6+",
+          "React fundamentals"
+        ]
+      },
+      {
+        "stage": "Backend (3-6 months)",
+        "items": [
+          "Node.js and Express or Django/Flask",
+          "REST API design",
+          "SQL and MongoDB"
+        ]
+      },
+      {
+        "stage": "Professional (6-10 months)",
+        "items": [
+          "Authentication and security",
+          "Docker and deployment",
+          "2 deployed full-stack projects"
+        ]
+      }
+    ],
+    "certifications": [
+      "Meta Full Stack Developer Certificate",
+      "AWS Cloud Practitioner",
+      "freeCodeCamp Full Stack"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "description": "Creates fast, accessible and visually polished user interfaces for the web.",
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "typescript",
+      "responsive design",
+      "git",
+      "tailwind",
+      "accessibility",
+      "rest api"
+    ],
+    "salary_lpa": {
+      "entry": 3.5,
+      "mid": 10,
+      "senior": 22
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "Semantic HTML, CSS Flexbox/Grid",
+          "JavaScript fundamentals"
+        ]
+      },
+      {
+        "stage": "Frameworks (2-5 months)",
+        "items": [
+          "React with hooks",
+          "State management",
+          "TypeScript"
+        ]
+      },
+      {
+        "stage": "Polish (5-8 months)",
+        "items": [
+          "Accessibility and performance",
+          "Testing with Jest",
+          "Portfolio of 3 live projects"
+        ]
+      }
+    ],
+    "certifications": [
+      "Meta Front-End Developer Certificate",
+      "Google UX Design Certificate"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "description": "Builds APIs, databases and server logic that power applications.",
+    "skills": [
+      "python",
+      "java",
+      "node.js",
+      "sql",
+      "rest api",
+      "django",
+      "flask",
+      "git",
+      "docker",
+      "postgresql",
+      "redis",
+      "system design"
+    ],
+    "salary_lpa": {
+      "entry": 4.5,
+      "mid": 13,
+      "senior": 28
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "One language deeply (Python/Java/Node)",
+          "SQL and relational design",
+          "Git"
+        ]
+      },
+      {
+        "stage": "Core (3-7 months)",
+        "items": [
+          "REST APIs with Django/Flask/Spring",
+          "Authentication, caching (Redis)",
+          "Unit and integration testing"
+        ]
+      },
+      {
+        "stage": "Scale (7-12 months)",
+        "items": [
+          "Docker, CI/CD",
+          "Basic system design",
+          "Message queues"
+        ]
+      }
+    ],
+    "certifications": [
+      "Oracle Java SE Certification",
+      "AWS Developer Associate"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "description": "Automates build, test, deployment and infrastructure to ship software reliably.",
+    "skills": [
+      "linux",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "git",
+      "aws",
+      "terraform",
+      "jenkins",
+      "bash",
+      "ansible",
+      "monitoring"
+    ],
+    "salary_lpa": {
+      "entry": 5,
+      "mid": 15,
+      "senior": 32
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Linux administration",
+          "Networking basics",
+          "Bash scripting and Git"
+        ]
+      },
+      {
+        "stage": "Tooling (3-7 months)",
+        "items": [
+          "Docker and Kubernetes",
+          "CI/CD with Jenkins/GitHub Actions",
+          "Terraform and Ansible"
+        ]
+      },
+      {
+        "stage": "Cloud (7-12 months)",
+        "items": [
+          "AWS/Azure deep-dive",
+          "Monitoring (Prometheus, Grafana)",
+          "Production-grade pipeline project"
+        ]
+      }
+    ],
+    "certifications": [
+      "AWS DevOps Engineer Professional",
+      "CKA (Kubernetes)",
+      "HashiCorp Terraform Associate"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "description": "Designs, deploys and operates cloud infrastructure and services.",
+    "skills": [
+      "aws",
+      "azure",
+      "gcp",
+      "linux",
+      "networking",
+      "terraform",
+      "docker",
+      "python",
+      "security",
+      "cloud"
+    ],
+    "salary_lpa": {
+      "entry": 5,
+      "mid": 15,
+      "senior": 30
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Networking and Linux",
+          "One cloud's core services"
+        ]
+      },
+      {
+        "stage": "Practice (3-7 months)",
+        "items": [
+          "IaC with Terraform",
+          "Serverless and containers",
+          "IAM and security"
+        ]
+      },
+      {
+        "stage": "Certify (7-10 months)",
+        "items": [
+          "Associate-level certification",
+          "Architecture projects"
+        ]
+      }
+    ],
+    "certifications": [
+      "AWS Solutions Architect Associate",
+      "Azure AZ-104",
+      "Google Associate Cloud Engineer"
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "description": "Protects systems and data by monitoring, detecting and responding to threats.",
+    "skills": [
+      "networking",
+      "linux",
+      "security",
+      "siem",
+      "penetration testing",
+      "python",
+      "cryptography",
+      "incident response",
+      "firewalls",
+      "owasp"
+    ],
+    "salary_lpa": {
+      "entry": 4.5,
+      "mid": 12,
+      "senior": 28
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Networking (TCP/IP, DNS)",
+          "Linux and Windows internals",
+          "Security fundamentals"
+        ]
+      },
+      {
+        "stage": "Skills (3-7 months)",
+        "items": [
+          "SIEM and log analysis",
+          "Vulnerability assessment, OWASP Top 10",
+          "Hands-on labs (TryHackMe, HackTheBox)"
+        ]
+      },
+      {
+        "stage": "Specialize (7-12 months)",
+        "items": [
+          "Pentesting or SOC track",
+          "Incident response playbooks"
+        ]
+      }
+    ],
+    "certifications": [
+      "CompTIA Security+",
+      "CEH",
+      "OSCP"
+    ]
+  },
+  {
+    "title": "Mobile App Developer",
+    "description": "Builds Android and iOS applications.",
+    "skills": [
+      "kotlin",
+      "java",
+      "swift",
+      "flutter",
+      "dart",
+      "android",
+      "firebase",
+      "rest api",
+      "git",
+      "ui design"
+    ],
+    "salary_lpa": {
+      "entry": 4,
+      "mid": 11,
+      "senior": 24
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "Kotlin or Dart",
+          "OOP and basic data structures"
+        ]
+      },
+      {
+        "stage": "Apps (2-6 months)",
+        "items": [
+          "Flutter or Android Jetpack",
+          "Firebase auth and database",
+          "REST API integration"
+        ]
+      },
+      {
+        "stage": "Publish (6-9 months)",
+        "items": [
+          "2 apps on Play Store",
+          "State management and testing"
+        ]
+      }
+    ],
+    "certifications": [
+      "Associate Android Developer",
+      "Flutter Certified Application Developer"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "description": "Researches users and designs intuitive, attractive digital experiences.",
+    "skills": [
+      "figma",
+      "user research",
+      "wireframing",
+      "prototyping",
+      "design thinking",
+      "ui design",
+      "usability testing",
+      "adobe xd",
+      "accessibility",
+      "typography"
+    ],
+    "salary_lpa": {
+      "entry": 3.5,
+      "mid": 9,
+      "senior": 20
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "Design principles, typography, color",
+          "Figma basics"
+        ]
+      },
+      {
+        "stage": "Process (2-5 months)",
+        "items": [
+          "User research and personas",
+          "Wireframes and prototypes",
+          "Usability testing"
+        ]
+      },
+      {
+        "stage": "Portfolio (5-8 months)",
+        "items": [
+          "3 detailed case studies",
+          "Design systems"
+        ]
+      }
+    ],
+    "certifications": [
+      "Google UX Design Certificate",
+      "Nielsen Norman UX Certification"
+    ]
+  },
+  {
+    "title": "Business Analyst",
+    "description": "Bridges business needs and technical teams through requirements, data and process analysis.",
+    "skills": [
+      "requirements gathering",
+      "sql",
+      "excel",
+      "power bi",
+      "stakeholder management",
+      "agile",
+      "jira",
+      "process modeling",
+      "communication",
+      "documentation"
+    ],
+    "salary_lpa": {
+      "entry": 4,
+      "mid": 10,
+      "senior": 22
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "Business analysis fundamentals",
+          "Excel and SQL"
+        ]
+      },
+      {
+        "stage": "Practice (2-5 months)",
+        "items": [
+          "User stories, BRD/FRD writing",
+          "Jira and Agile/Scrum",
+          "Process flow diagrams"
+        ]
+      },
+      {
+        "stage": "Advance (5-8 months)",
+        "items": [
+          "Dashboards in Power BI",
+          "Case studies and domain knowledge"
+        ]
+      }
+    ],
+    "certifications": [
+      "CBAP / ECBA (IIBA)",
+      "PSM I (Scrum.org)"
+    ]
+  },
+  {
+    "title": "Software Tester (QA Engineer)",
+    "description": "Ensures software quality through manual and automated testing.",
+    "skills": [
+      "manual testing",
+      "selenium",
+      "test cases",
+      "sql",
+      "java",
+      "python",
+      "jira",
+      "api testing",
+      "postman",
+      "agile",
+      "git"
+    ],
+    "salary_lpa": {
+      "entry": 3.5,
+      "mid": 8,
+      "senior": 18
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-2 months)",
+        "items": [
+          "SDLC/STLC",
+          "Writing test cases and bug reports"
+        ]
+      },
+      {
+        "stage": "Automation (2-6 months)",
+        "items": [
+          "Selenium with Java/Python",
+          "API testing with Postman",
+          "CI integration"
+        ]
+      },
+      {
+        "stage": "Advanced (6-9 months)",
+        "items": [
+          "Performance testing (JMeter)",
+          "Test frameworks (pytest/TestNG)"
+        ]
+      }
+    ],
+    "certifications": [
+      "ISTQB Foundation",
+      "Selenium certification"
+    ]
+  },
+  {
+    "title": "Product Manager",
+    "description": "Defines product vision and roadmap, aligning users, business and engineering.",
+    "skills": [
+      "product strategy",
+      "roadmapping",
+      "user research",
+      "agile",
+      "sql",
+      "analytics",
+      "stakeholder management",
+      "jira",
+      "communication",
+      "prioritization"
+    ],
+    "salary_lpa": {
+      "entry": 8,
+      "mid": 22,
+      "senior": 45
+    },
+    "roadmap": [
+      {
+        "stage": "Foundation (0-3 months)",
+        "items": [
+          "Product thinking, frameworks (RICE, MoSCoW)",
+          "Analytics basics and SQL"
+        ]
+      },
+      {
+        "stage": "Practice (3-8 months)",
+        "items": [
+          "Write PRDs and user stories",
+          "Run discovery interviews",
+          "Ship a side product"
+        ]
+      },
+      {
+        "stage": "Transition (8-12 months)",
+        "items": [
+          "PM case interviews",
+          "Associate PM roles or internal move"
+        ]
+      }
+    ],
+    "certifications": [
+      "Pragmatic Institute",
+      "Product School PMC",
+      "CSPO"
+    ]
+  }
+]

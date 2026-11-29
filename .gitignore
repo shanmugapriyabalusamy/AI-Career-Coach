@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+career_coach.db
+.pytest_cache/

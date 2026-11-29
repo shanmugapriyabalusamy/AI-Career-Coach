@@ -1,0 +1,429 @@
+{
+  "general": {
+    "behavioral": [
+      {
+        "q": "Tell me about yourself.",
+        "keywords": [
+          "education",
+          "project",
+          "skill",
+          "experience",
+          "goal",
+          "interested"
+        ],
+        "tip": "Use present-past-future: who you are now, what you've done, what you want next. Keep it under 90 seconds."
+      },
+      {
+        "q": "Describe a time you faced a difficult challenge and how you handled it.",
+        "keywords": [
+          "situation",
+          "task",
+          "action",
+          "result",
+          "learned",
+          "challenge"
+        ],
+        "tip": "Use the STAR method and end with a measurable result."
+      },
+      {
+        "q": "Tell me about a time you worked in a team and there was a conflict.",
+        "keywords": [
+          "team",
+          "conflict",
+          "listened",
+          "resolved",
+          "communication",
+          "outcome"
+        ],
+        "tip": "Show empathy and a constructive resolution, not blame."
+      },
+      {
+        "q": "Why should we hire you?",
+        "keywords": [
+          "skills",
+          "value",
+          "contribute",
+          "project",
+          "learn",
+          "fit"
+        ],
+        "tip": "Match 2-3 of your strengths directly to the job requirements."
+      },
+      {
+        "q": "Where do you see yourself in five years?",
+        "keywords": [
+          "grow",
+          "learn",
+          "role",
+          "contribute",
+          "lead",
+          "goal"
+        ],
+        "tip": "Show ambition aligned with the company's growth path."
+      },
+      {
+        "q": "What is your biggest weakness?",
+        "keywords": [
+          "weakness",
+          "improving",
+          "working on",
+          "feedback",
+          "learned",
+          "steps"
+        ],
+        "tip": "Pick a real but non-critical weakness and show active improvement."
+      }
+    ]
+  },
+  "technical": {
+    "Data Scientist": [
+      {
+        "q": "Explain the bias-variance tradeoff.",
+        "keywords": [
+          "bias",
+          "variance",
+          "overfitting",
+          "underfitting",
+          "complexity",
+          "regularization"
+        ],
+        "tip": "Mention how regularization and more data affect each."
+      },
+      {
+        "q": "How do you handle imbalanced datasets?",
+        "keywords": [
+          "smote",
+          "oversampling",
+          "undersampling",
+          "class weight",
+          "precision",
+          "recall",
+          "f1"
+        ],
+        "tip": "Cover resampling, class weights and the right metrics."
+      },
+      {
+        "q": "Difference between L1 and L2 regularization?",
+        "keywords": [
+          "lasso",
+          "ridge",
+          "sparsity",
+          "penalty",
+          "coefficients",
+          "feature selection"
+        ],
+        "tip": "L1 yields sparse solutions; L2 shrinks weights smoothly."
+      },
+      {
+        "q": "How would you evaluate a classification model?",
+        "keywords": [
+          "accuracy",
+          "precision",
+          "recall",
+          "roc",
+          "auc",
+          "confusion matrix",
+          "cross-validation"
+        ],
+        "tip": "Tie metric choice to business cost of errors."
+      }
+    ],
+    "Data Analyst": [
+      {
+        "q": "What is the difference between INNER JOIN and LEFT JOIN?",
+        "keywords": [
+          "matching",
+          "rows",
+          "null",
+          "left table",
+          "all rows",
+          "unmatched"
+        ],
+        "tip": "Give a quick example with two tables."
+      },
+      {
+        "q": "How do you clean a messy dataset?",
+        "keywords": [
+          "missing",
+          "duplicates",
+          "outliers",
+          "format",
+          "validation",
+          "standardize"
+        ],
+        "tip": "Describe a step-by-step workflow and tools."
+      },
+      {
+        "q": "How would you design a sales dashboard?",
+        "keywords": [
+          "kpi",
+          "audience",
+          "filters",
+          "trend",
+          "visual",
+          "drill"
+        ],
+        "tip": "Start from the stakeholder's decisions, not the charts."
+      }
+    ],
+    "Machine Learning Engineer": [
+      {
+        "q": "How do you deploy a model to production?",
+        "keywords": [
+          "api",
+          "docker",
+          "monitoring",
+          "versioning",
+          "ci/cd",
+          "latency",
+          "scaling"
+        ],
+        "tip": "Cover serving, packaging, monitoring and rollback."
+      },
+      {
+        "q": "What is data drift and how do you detect it?",
+        "keywords": [
+          "distribution",
+          "monitoring",
+          "retrain",
+          "threshold",
+          "psi",
+          "concept drift"
+        ],
+        "tip": "Differentiate data drift vs concept drift."
+      }
+    ],
+    "Full Stack Developer": [
+      {
+        "q": "Explain how the browser renders a web page.",
+        "keywords": [
+          "dom",
+          "cssom",
+          "render tree",
+          "layout",
+          "paint",
+          "javascript"
+        ],
+        "tip": "Walk through the pipeline in order."
+      },
+      {
+        "q": "REST vs GraphQL - when would you choose each?",
+        "keywords": [
+          "endpoint",
+          "over-fetching",
+          "schema",
+          "caching",
+          "flexibility",
+          "simplicity"
+        ],
+        "tip": "Be balanced and mention trade-offs."
+      },
+      {
+        "q": "How do you secure a web application?",
+        "keywords": [
+          "authentication",
+          "authorization",
+          "xss",
+          "csrf",
+          "sql injection",
+          "https",
+          "hashing"
+        ],
+        "tip": "Name concrete attacks and their mitigations."
+      }
+    ],
+    "Frontend Developer": [
+      {
+        "q": "What is the virtual DOM in React?",
+        "keywords": [
+          "diff",
+          "reconciliation",
+          "real dom",
+          "performance",
+          "state",
+          "render"
+        ],
+        "tip": "Explain why it improves update efficiency."
+      },
+      {
+        "q": "How do you make a site accessible?",
+        "keywords": [
+          "aria",
+          "semantic",
+          "keyboard",
+          "contrast",
+          "alt text",
+          "screen reader"
+        ],
+        "tip": "Mention WCAG and testing tools."
+      }
+    ],
+    "Backend Developer": [
+      {
+        "q": "How would you design a rate limiter?",
+        "keywords": [
+          "token bucket",
+          "redis",
+          "window",
+          "requests",
+          "429",
+          "distributed"
+        ],
+        "tip": "Discuss algorithm choice and storage."
+      },
+      {
+        "q": "Explain database indexing and its trade-offs.",
+        "keywords": [
+          "b-tree",
+          "read",
+          "write",
+          "performance",
+          "storage",
+          "query"
+        ],
+        "tip": "Faster reads, slower writes and more space."
+      }
+    ],
+    "DevOps Engineer": [
+      {
+        "q": "Explain a CI/CD pipeline you would build.",
+        "keywords": [
+          "build",
+          "test",
+          "deploy",
+          "artifact",
+          "rollback",
+          "automation",
+          "stages"
+        ],
+        "tip": "Mention quality gates and rollback strategy."
+      },
+      {
+        "q": "Docker vs virtual machines?",
+        "keywords": [
+          "container",
+          "kernel",
+          "isolation",
+          "lightweight",
+          "hypervisor",
+          "image"
+        ],
+        "tip": "Containers share the host kernel."
+      }
+    ],
+    "Cloud Engineer": [
+      {
+        "q": "How do you design a highly available architecture?",
+        "keywords": [
+          "multi-az",
+          "load balancer",
+          "auto scaling",
+          "redundancy",
+          "failover",
+          "backup"
+        ],
+        "tip": "Remove single points of failure."
+      }
+    ],
+    "Cybersecurity Analyst": [
+      {
+        "q": "What is the difference between symmetric and asymmetric encryption?",
+        "keywords": [
+          "key",
+          "public",
+          "private",
+          "aes",
+          "rsa",
+          "speed",
+          "exchange"
+        ],
+        "tip": "Mention hybrid use in TLS."
+      },
+      {
+        "q": "How would you respond to a suspected phishing incident?",
+        "keywords": [
+          "isolate",
+          "investigate",
+          "report",
+          "block",
+          "reset",
+          "lessons",
+          "logs"
+        ],
+        "tip": "Follow detect-contain-eradicate-recover."
+      }
+    ],
+    "Mobile App Developer": [
+      {
+        "q": "Explain the Android activity lifecycle.",
+        "keywords": [
+          "oncreate",
+          "onstart",
+          "onresume",
+          "onpause",
+          "onstop",
+          "ondestroy"
+        ],
+        "tip": "Explain why lifecycle awareness prevents leaks."
+      }
+    ],
+    "UI/UX Designer": [
+      {
+        "q": "Walk me through your design process.",
+        "keywords": [
+          "research",
+          "persona",
+          "wireframe",
+          "prototype",
+          "test",
+          "iterate"
+        ],
+        "tip": "Use one real project as the thread."
+      }
+    ],
+    "Business Analyst": [
+      {
+        "q": "How do you gather and prioritize requirements?",
+        "keywords": [
+          "stakeholder",
+          "interview",
+          "moscow",
+          "backlog",
+          "scope",
+          "documentation",
+          "priority"
+        ],
+        "tip": "Show you manage conflicting stakeholder needs."
+      }
+    ],
+    "Software Tester (QA Engineer)": [
+      {
+        "q": "Difference between smoke and regression testing?",
+        "keywords": [
+          "build",
+          "stability",
+          "critical",
+          "existing",
+          "changes",
+          "automation"
+        ],
+        "tip": "Smoke is shallow and quick; regression protects old features."
+      }
+    ],
+    "Product Manager": [
+      {
+        "q": "How would you prioritize features for a new release?",
+        "keywords": [
+          "impact",
+          "effort",
+          "rice",
+          "user",
+          "data",
+          "trade-off",
+          "stakeholders"
+        ],
+        "tip": "State a framework and defend a decision."
+      }
+    ]
+  }
+}

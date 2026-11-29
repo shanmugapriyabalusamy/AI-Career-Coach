@@ -1,0 +1,23 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210 | linkedin.com/in/priyasharma | github.com/priyasharma
+
+SUMMARY
+Final-year B.Sc Data Science student passionate about machine learning and analytics.
+
+EDUCATION
+B.Sc Data Science, Chennai - CGPA 8.6
+
+SKILLS
+Python, SQL, pandas, NumPy, scikit-learn, XGBoost, Streamlit, Power BI, Excel, Git, statistics, data visualization
+
+PROJECTS
+- Developed an AI-powered fake news detection system using NLP, BERT and XGBoost; improved F1 score by 12% over baseline.
+- Built a flood risk prediction dashboard with Streamlit and Folium serving 500+ users.
+- Designed and deployed a garbage overflow prediction model, reducing missed pickups by 18%.
+
+EXPERIENCE
+Data Analyst Intern - analyzed 10k records, automated weekly reports and reduced manual work by 6 hours per week.
+Led a team of 4 students to organize community awareness camps, delivered 3 events.
+
+CERTIFICATIONS
+IBM Data Science Professional Certificate
